@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e1b4b);
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-container {
+  background: rgba(30, 41, 59, 0.85);
+  border: 2px solid #38bdf8;
+  border-radius: 20px;
+  padding: 35px 30px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.3);
+}
+
+h1 {
+  font-size: 26px;
+  color: #38bdf8;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.stats-board {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat-box {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 12px;
+  flex: 1;
+}
+
+.stat-box span {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #94a3b8;
+}
+
+.stat-box p {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 5px;
+  color: #facc15;
+}
+
+#HealthPoints {
+  color: #f43f5e;
+}
+
+.vs-section {
+  margin-bottom: 25px;
+}
+
+.vs-badge {
+  display: inline-block;
+  background: #f43f5e;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.mystery-circle {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto;
+  background: radial-gradient(circle, #38bdf8, #0284c7);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.6);
+  border: 3px solid #e0f2fe;
+}
+
+.mystery-circle p {
+  font-size: 38px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="number"] {
+  width: 60%;
+  padding: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 10px;
+  border: 2px solid #334155;
+  background: #0f172a;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="number"]:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+}
+
+button {
+  width: 40%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(34, 197, 94, 0.4);
+}
+
+button:disabled {
+  background: #475569;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+.restart-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    display: none;
+}
+
+.restart-btn:hover {
+    box-shadow: 0 5px 15px rgba(245, 158, 11, 0.4);
+}

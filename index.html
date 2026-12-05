@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/index.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>🎯 Gizli Ədədi Tap</h1>
+      <p class="subtitle">10 ilə 20 arasında bir ədəd təxmin et</p>
+      <div class="stats-board">
+        <div class="stat-box">
+          <span>Score</span>
+          <p id="Points">0</p>
+        </div>
+        <div class="stat-box">
+          <span>Lives</span>
+          <p id="HealthPoints">3</p>
+        </div>
+      </div>
+      <div class="vs-section">
+        <span class="vs-badge">VS</span>
+        <div class="mystery-circle">
+          <p id="komputerinEdedi">?</p>
+        </div>
+      </div>
+      <div class="input-group"></div>
+        <input
+          type="number"
+          id="texminInput"
+          placeholder="10 - 20"
+          min="10"
+          max="20"
+        />
+        <button id="restartBtn" class="restart-btn">🔄 Yenidən Başla</button>
+    </div>
+        <button id="checkBtn">Check</button>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
